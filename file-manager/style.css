@@ -1,0 +1,75 @@
+
+/* Общие настройки */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+}
+
+/* Шапка */
+
+header {
+    padding: 25px;
+    border-bottom: 1px solid gray;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Основная часть */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Сетка файлов */
+
+.file-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.file {
+    padding: 20px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Планшеты и компьютеры */
+
+@media (min-width: 768px) {
+    .file-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Подвал */
+
+footer {
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    background-color: #eeeeee;
+}
